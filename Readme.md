@@ -12,6 +12,8 @@ Public Proof-of-Work repository documenting my 90-day deep-dive into **AI Red Te
 | # | Platform | Lab / Target | OWASP LLM Category | Writeup |
 |---|----------|--------------|--------------------|---------|
 | 01 | PortSwigger Academy | Exploiting LLM APIs with Excessive Agency | LLM06 — Excessive Agency | [Read Writeup](labs/portswigger-lab1-excessive-agency.md) |
+| 02 | PortSwigger Academy | Exploiting Vulnerabilities in LLM APIs | LLM06 / LLM05 — API Chaining & OS Command Injection | [Read Writeup](labs/portswigger-lab2-llm-api-vulnerabilities.md) |
+
 
 ## Repository Structure
 - `labs/` — Reproducible attack chains, root cause analyses, and engineering guardrails for hands-on security labs.
