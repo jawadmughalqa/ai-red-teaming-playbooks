@@ -2,6 +2,7 @@
 
 ![PortSwigger Lab 2 Solved](../portswigger-lab2-solved.png)
 
+- **Lab Link:** [PortSwigger Academy — Exploiting vulnerabilities in LLM APIs](https://portswigger.net/web-security/llm-attacks/lab-exploiting-vulnerabilities-in-llm-apis)
 - **Level:** Practitioner
 - **Category:** OWASP LLM06 (Excessive Agency) / OWASP LLM05 (Improper Output Handling) — Chained with OS Command Injection
 - **Target:** PortSwigger Web Security Academy — Live Support Chatbot (`Arti Ficial`)
